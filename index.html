@@ -213,7 +213,7 @@
       inset: 0;
       width: 100%;
       height: 100%;
-      background-image: url('assets/images/bg.jpg');
+      background-image: url('bg.jpg');
       background-size: cover;
       background-position: center center;
       background-repeat: no-repeat;
@@ -537,7 +537,7 @@
       width: 48px;
       height: 48px;
       border-radius: 10px;
-      background: url('assets/images/bg.jpg') center/cover no-repeat, linear-gradient(135deg, #ff5f6d, #ffc371);
+      background: url('bg.jpg') center/cover no-repeat, linear-gradient(135deg, #ff5f6d, #ffc371);
       flex-shrink: 0;
     }
 
@@ -1531,16 +1531,16 @@
 <body>
 
   <!-- ================= ALL AUDIO ASSETS ================= -->
-  <audio id="treeAudio" loop preload="auto" src="assets/audio/aud.mp3"></audio>
-  <audio id="windAudio" preload="auto" src="assets/audio/wind.mp3"></audio>
-  <audio id="bgSong" preload="auto" loop src="assets/audio/song.mp3"></audio>
-  <audio id="balloonPopAudio" preload="auto" src="assets/audio/baloon.mp3"></audio>
-  <audio id="counterSfx" preload="auto" src="assets/audio/1-21-change.mp3"></audio>
-  <audio id="pauseSfx" preload="auto" src="assets/audio/21-pause.mp3"></audio>
-  <audio id="fireSfx" preload="auto" src="assets/audio/21-fire.mp3"></audio>
-  <audio id="kissingAudio" preload="auto" loop src="assets/audio/kissing.mp3"></audio>
-  <audio id="letterAudio" preload="auto" loop src="assets/audio/mysong.mp3">
-    <source src="assets/audio/mysong.mpe" type="audio/mpeg">
+  <audio id="treeAudio" loop preload="auto" src="aud.mp3"></audio>
+  <audio id="windAudio" preload="auto" src="wind.mp3"></audio>
+  <audio id="bgSong" preload="auto" loop src="song.mp3"></audio>
+  <audio id="balloonPopAudio" preload="auto" src="baloon.mp3"></audio>
+  <audio id="counterSfx" preload="auto" src="1-21-change.mp3"></audio>
+  <audio id="pauseSfx" preload="auto" src="21-pause.mp3"></audio>
+  <audio id="fireSfx" preload="auto" src="21-fire.mp3"></audio>
+  <audio id="kissingAudio" preload="auto" loop src="kissing.mp3"></audio>
+  <audio id="letterAudio" preload="auto" loop src="mysong.mp3">
+    <source src="mysong.mpe" type="audio/mpeg">
   </audio>
 
   <!-- =====================================================================
@@ -1623,7 +1623,7 @@
       <div id="gift-screen">
         <div class="gift-wrapper" id="open-gift-btn" role="button" aria-label="Unwrap gift">
           <div class="gift-glow"></div>
-          <img src="assets/images/gift.png" alt="Pink Gift Box" />
+          <img src="gift.png" alt="Pink Gift Box" />
         </div>
         <h1 class="gift-title">A little piece of my heart, just for you</h1>
         <p class="gift-sub">(tap gently to unwrap)</p>
@@ -1639,7 +1639,7 @@
         <div class="door-kicker">Our Private Palace Room ✨</div>
         <h2 class="door-heading">Step Inside Our World</h2>
         <div class="door-frame" id="open-door-btn" role="button" tabindex="0">
-          <img src="assets/images/door.png" alt="Palace Couple Door" />
+          <img src="door.png" alt="Palace Couple Door" />
         </div>
         <p class="door-caption">touch the palace door to unlock 🔐</p>
       </div>
@@ -1647,7 +1647,7 @@
       <!-- STAGE 4: 4-DIGIT PASSCODE MODAL -->
       <div id="passcode-modal" aria-hidden="true">
         <div id="keypad-container" style="display:flex; flex-direction:column; align-items:center; width:100%;">
-          <img class="modal-door-thumb" src="assets/images/door.png" alt="Couple Door" />
+          <img class="modal-door-thumb" src="door.png" alt="Couple Door" />
           <h3 class="modal-title">Unlock Our Couple Room</h3>
           <div class="hint-box">
             <p class="modal-sub" id="passcode-hint">passord hint : aapka birth date 09 or mera birth date --</p>
@@ -1689,7 +1689,7 @@
       <!-- STAGE 6: 2-PAGE BOOK FLIPBOOK PREVIEW -->
       <div id="book-screen">
         <header class="top-header">
-          <img id="topGif" src="assets/images/gif.gif" alt="Cute Animation" class="top-gif" />
+          <img id="topGif" src="gif.gif" alt="Cute Animation" class="top-gif" />
         </header>
 
         <main class="stage-wrapper" id="stageWrapper">
@@ -1712,13 +1712,13 @@
 
         <footer class="controls">
           <button class="arrow-btn prev-arrow" id="prevBtn" aria-label="Previous Pages" disabled>
-            <img id="prevArrow" src="assets/images/arrow.png" alt="Previous" />
+            <img id="prevArrow" src="arrow.png" alt="Previous" />
           </button>
 
           <div class="page-info" id="pageInfo">Page 1-2</div>
 
           <button class="arrow-btn next-arrow" id="nextBtn" aria-label="Next Pages" disabled>
-            <img id="nextArrow" src="assets/images/arrow.png" alt="Next" />
+            <img id="nextArrow" src="arrow.png" alt="Next" />
           </button>
         </footer>
 
@@ -2438,8 +2438,8 @@
         } catch (e) {}
       }
 
-      prepareBoostedSfx('pause', 'assets/audio/21-pause.mp3');
-      prepareBoostedSfx('fire', 'assets/audio/21-fire.mp3');
+      prepareBoostedSfx('pause', '21-pause.mp3');
+      prepareBoostedSfx('fire', '21-fire.mp3');
 
       const mediaGainNodes = new WeakMap();
 
@@ -2946,7 +2946,7 @@
           if (!AudioContextClass) return;
           if (!audioCtx) audioCtx = new AudioContextClass();
 
-          const response = await fetch('assets/audio/1-21-change.mp3');
+          const response = await fetch('1-21-change.mp3');
           const arrayBuffer = await response.arrayBuffer();
           const decoded = await audioCtx.decodeAudioData(arrayBuffer);
 
@@ -3106,10 +3106,10 @@
       const DEFAULT_HINT_TEXT = "passord hint : aapka birth date 09 or mera birth date --";
 
       const ROSE_ASSETS = [
-        { src: "assets/images/rose-red.png",    baseRotate: 14 },
-        { src: "assets/images/rose-pink.png",   baseRotate: -6 },
-        { src: "assets/images/rose-peach.png",  baseRotate: 8 },
-        { src: "assets/images/rose-yellow.png", baseRotate: 0 }
+        { src: "rose-red.png",    baseRotate: 14 },
+        { src: "rose-pink.png",   baseRotate: -6 },
+        { src: "rose-peach.png",  baseRotate: 8 },
+        { src: "rose-yellow.png", baseRotate: 0 }
       ];
 
       const giftScreen    = document.getElementById("gift-screen");
@@ -3259,7 +3259,7 @@
       }
 
       // 3. Book Flipbook Logic
-      const DEFAULT_PDF_URL = 'assets/book.pdf';
+      const DEFAULT_PDF_URL = 'book.pdf';
       if (window.pdfjsLib) {
         pdfjsLib.GlobalWorkerOptions.workerSrc =
           'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
@@ -3412,7 +3412,7 @@
         } catch (err) {
           console.error(err);
           statusOverlay.innerHTML =
-            'book.pdf लोड नहीं हो सकी।<br><small style="font-weight:400;margin-top:6px;">सुनिश्चित करें कि <b>assets/book.pdf</b> सही जगह पर है और पेज Live Server या Netlify पर खुला है।</small>';
+            'book.pdf लोड नहीं हो सकी।<br><small style="font-weight:400;margin-top:6px;">सुनिश्चित करें कि <b>book.pdf</b> सही जगह पर है और पेज Live Server या Netlify पर खुला है।</small>';
         }
       }
 
